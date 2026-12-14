@@ -1,4 +1,4 @@
-# BrightSpark Electrical — One-page website
+# Redemption Electrical Engineer — One-page website
 
 A responsive one-page electrician business website built with plain HTML, CSS and JavaScript.
 
@@ -11,7 +11,7 @@ A responsive one-page electrician business website built with plain HTML, CSS an
 Open `index.html` in a browser. For local development, you can also use VS Code Live Server.
 
 ## Customize before publishing
-1. Replace `BrightSpark Electrical` with the real business name.
+1. Replace `Redemption Electrical Engineer` with the real business name.
 2. Update the phone number in `index.html` (top bar, contact section and floating WhatsApp link).
 3. Update `WHATSAPP_NUMBER` in `script.js` using international digits only, with no `+` or spaces. For Ghana, use `233` followed by the number without its leading `0`.
 4. Replace the sample email and location.
