@@ -1,4 +1,4 @@
-# BrightSpark Electrical — One-page website
+# Redemption Electrical Engineer — One-page website
 
 A responsive one-page electrician business website built with plain HTML, CSS and JavaScript.
 
