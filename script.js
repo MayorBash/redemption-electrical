@@ -1,4 +1,4 @@
-// Redemption Electrical Engineer — update the WhatsApp number in this file and in index.html.
+// Redemption Electrical Engineering — update the WhatsApp number in this file and in index.html.
 const WHATSAPP_NUMBER = "233534372167"; // International format, digits only. Example Ghana: 23324XXXXXXX
 
 const menuToggle = document.querySelector(".menu-toggle");
@@ -34,7 +34,7 @@ contactForm.addEventListener("submit", (event) => {
   const message = String(formData.get("message")).trim();
 
   const whatsappMessage = [
-    "Redemption Electrical Engineer, I would like to request a quote.",
+    "Redemption Electrical Engineering, I would like to request a quote.",
     "",
     `Name: ${name}`,
     `Phone: ${phone}`,
