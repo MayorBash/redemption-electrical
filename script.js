@@ -34,7 +34,7 @@ contactForm.addEventListener("submit", (event) => {
   const message = String(formData.get("message")).trim();
 
   const whatsappMessage = [
-    "Hello BrightSpark Electrical, I would like to request a quote.",
+    "Redemption Electrical Engineer, I would like to request a quote.",
     "",
     `Name: ${name}`,
     `Phone: ${phone}`,
